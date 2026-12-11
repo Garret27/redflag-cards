@@ -1,0 +1,863 @@
+{
+  "format": 1,
+  "updated": "2026-12-11T19:53:18Z",
+  "prompts": [
+    {
+      "text": "Your new roommate...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your surgeon...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your babysitter...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new boss...",
+      "rating": "mild"
+    },
+    {
+      "text": "The pilot of your flight...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your lab partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your best friend's new partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your next-door neighbor...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person running for mayor...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your wedding planner...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your plus-one to the family reunion...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your road-trip buddy for 14 hours...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your kid's soccer coach...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your dentist...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your landlord...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new VRChat best friend...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your co-op partner for a 40-hour game...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your personal chef...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your hairdresser...",
+      "rating": "mild"
+    },
+    {
+      "text": "The lifeguard on duty...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your camping buddy for a week...",
+      "rating": "mild"
+    },
+    {
+      "text": "The captain of your cruise ship...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person stuck in the elevator with you...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your cat sitter...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your gym spotter...",
+      "rating": "mild"
+    },
+    {
+      "text": "The tech support person fixing your PC...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your blind date...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new step-parent...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person sharing your tent at a rainy music festival...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your massage therapist...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person in the airplane seat next to you for 16 hours...",
+      "rating": "spicy"
+    }
+  ],
+  "white": [
+    {
+      "text": "Owns a Shiba Inu named Sergeant Biscuit",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes a million dollars a year",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a college degree in something actually useful",
+      "rating": "mild"
+    },
+    {
+      "text": "Always smells like fresh-baked cookies",
+      "rating": "mild"
+    },
+    {
+      "text": "Remembers everyone's birthday",
+      "rating": "mild"
+    },
+    {
+      "text": "Can fix any appliance with a paperclip",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a world-class cuddler",
+      "rating": "mild"
+    },
+    {
+      "text": "Pays for every meal, no questions asked",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a beach house you can use for free",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a perfect singing voice",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives the best back massages",
+      "rating": "mild"
+    },
+    {
+      "text": "Is fluent in seven languages",
+      "rating": "mild"
+    },
+    {
+      "text": "Never gets angry, ever",
+      "rating": "mild"
+    },
+    {
+      "text": "Brings you breakfast in bed every morning",
+      "rating": "mild"
+    },
+    {
+      "text": "Can cook any dish after tasting it once",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a private island",
+      "rating": "mild"
+    },
+    {
+      "text": "Is extremely good-looking",
+      "rating": "mild"
+    },
+    {
+      "text": "Always has snacks in their pockets",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows a guy for literally everything",
+      "rating": "mild"
+    },
+    {
+      "text": "Can talk to animals, and the animals like you",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives amazing, thoughtful gifts",
+      "rating": "mild"
+    },
+    {
+      "text": "Laughs at all your jokes, even the bad ones",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a pet otter that holds your hand",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a working time machine (it only goes back 10 minutes)",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a licensed helicopter pilot",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets front-row tickets to everything",
+      "rating": "mild"
+    },
+    {
+      "text": "Always finds the perfect parking spot",
+      "rating": "mild"
+    },
+    {
+      "text": "Does the dishes without being asked",
+      "rating": "mild"
+    },
+    {
+      "text": "Has the patience of a saint",
+      "rating": "mild"
+    },
+    {
+      "text": "Smells like a pine forest after the rain",
+      "rating": "mild"
+    },
+    {
+      "text": "Never snores",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a giant library with a secret bookshelf door",
+      "rating": "mild"
+    },
+    {
+      "text": "Can make anyone laugh in five seconds",
+      "rating": "mild"
+    },
+    {
+      "text": "Carries you in every video game match",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a lifetime supply of pizza",
+      "rating": "mild"
+    },
+    {
+      "text": "Builds you custom furniture for fun",
+      "rating": "mild"
+    },
+    {
+      "text": "Is an incredible listener",
+      "rating": "mild"
+    },
+    {
+      "text": "Is always on time, usually early",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a heated pool with a waterslide",
+      "rating": "mild"
+    },
+    {
+      "text": "Grows perfect avocados in their backyard",
+      "rating": "mild"
+    },
+    {
+      "text": "Wakes up cheerful every single day",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a photographic memory",
+      "rating": "mild"
+    },
+    {
+      "text": "Can fold a fitted sheet perfectly",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps their house spotless",
+      "rating": "mild"
+    },
+    {
+      "text": "Always picks up the phone",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives the world's best hugs",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a free unlimited airline pass and brings a plus-one",
+      "rating": "mild"
+    },
+    {
+      "text": "Writes you handwritten letters",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns three golden retrievers",
+      "rating": "mild"
+    },
+    {
+      "text": "Won an Olympic gold medal (in curling)",
+      "rating": "mild"
+    },
+    {
+      "text": "Volunteers at the animal shelter every weekend",
+      "rating": "mild"
+    },
+    {
+      "text": "Can beatbox like a professional",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows every word to every song you like",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a certified genius",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a full retro arcade in their basement",
+      "rating": "mild"
+    },
+    {
+      "text": "Remembers your coffee order forever",
+      "rating": "mild"
+    },
+    {
+      "text": "Is great with kids and grandparents alike",
+      "rating": "mild"
+    },
+    {
+      "text": "Has impeccable fashion sense",
+      "rating": "mild"
+    },
+    {
+      "text": "Does your taxes for free",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a self-driving car that also makes smoothies",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows a flawless card trick",
+      "rating": "mild"
+    },
+    {
+      "text": "Never posts embarrassing photos of you",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a castle in the Scottish Highlands",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a contagious laugh",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the best wingperson alive",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives you their last fry, every time",
+      "rating": "mild"
+    },
+    {
+      "text": "Can do your hair better than a salon",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a parrot trained to compliment you",
+      "rating": "mild"
+    },
+    {
+      "text": "Always has a phone charger that fits",
+      "rating": "mild"
+    },
+    {
+      "text": "Can parallel park in one try",
+      "rating": "mild"
+    },
+    {
+      "text": "Bakes world-class cinnamon rolls",
+      "rating": "mild"
+    },
+    {
+      "text": "Can fix your computer in five minutes",
+      "rating": "mild"
+    },
+    {
+      "text": "Has never had a bad hair day",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a hot air balloon and gives free rides",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a famous movie stunt double",
+      "rating": "mild"
+    },
+    {
+      "text": "Can sleep anywhere and never complains",
+      "rating": "mild"
+    },
+    {
+      "text": "Plays the cello beautifully at sunset",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a grandma who knits you a sweater every winter",
+      "rating": "mild"
+    },
+    {
+      "text": "Is undefeated at trivia night",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes perfect pancakes in fun shapes",
+      "rating": "mild"
+    },
+    {
+      "text": "Will drive you to the airport at 4 AM",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a cabin in the mountains with a hot tub",
+      "rating": "mild"
+    },
+    {
+      "text": "Is unbelievably attractive and dresses even better",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has abs you could grate cheese on",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a rich great-aunt leaving everything to you",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will help you move a couch at 2 AM, no questions asked",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a hot tub on the roof",
+      "rating": "spicy"
+    },
+    {
+      "text": "Never judges you for anything, ever",
+      "rating": "spicy"
+    },
+    {
+      "text": "Owns a fully stocked candy store",
+      "rating": "spicy"
+    },
+    {
+      "text": "Smells incredible even after the gym",
+      "rating": "spicy"
+    },
+    {
+      "text": "Takes the blame every time you fart in public",
+      "rating": "spicy"
+    },
+    {
+      "text": "Always has mints and offers them politely",
+      "rating": "spicy"
+    },
+    {
+      "text": "Gets you into every VIP section",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a personal chef who also does your laundry",
+      "rating": "spicy"
+    },
+    {
+      "text": "Gives foot rubs without being asked",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will hold your hair back, no matter what",
+      "rating": "spicy"
+    }
+  ],
+  "red": [
+    {
+      "text": "Chews ice loudly at all times",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Replies to every text with \"k\"",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Claps when the plane lands",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Puts ketchup on everything, including cereal",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Calls every dog \"Steve\"",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Narrates their own life in a whisper",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Laughs like a dolphin",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Speaks only in movie quotes on Tuesdays",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Reclines their airplane seat all the way, always",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Leaves exactly one bite of food in the fridge",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Says \"literally\" every other word",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Wears socks with sandals all year round",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a 45-second voicemail greeting",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps 400 browser tabs open",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Spoils the ending of every movie",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Hums elevator music when nervous",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Insists the Earth is shaped like a taco",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Types with one finger, very slowly, loudly",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Microwaves fish at the office",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Calls their mom to approve every decision, including your food order",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a framed photo of their ex in the bathroom",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Brings their pet tarantula to restaurants",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Talks to their houseplants, and the plants don't like you",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a 3-hour morning routine that involves yodeling",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Insists on being called \"Captain\" at all times",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Is in seven pyramid schemes and wants you in all of them",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a spreadsheet of every favor you owe them",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Only eats food shaped like animals",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a life-size cardboard cutout of themselves in every room",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Does a dramatic slow-motion run everywhere",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Hosts a podcast about their own dreams (episode 400)",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Gets into fistfights with geese",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Rates your cooking out loud, out of ten, every meal",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Re-gifts your gifts back to you",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Breaks into the Macarena whenever someone says \"hey\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a collection of 300 ventriloquist dummies, all named Gary",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Reads your texts out loud in a pirate voice",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Thinks every song on the radio is about them",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Is legally married to a lighthouse",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Lives in the sewer by choice and calls it \"the condo\"",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Believes they're a vampire and hasn't seen sunlight in six years",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is wanted in three countries for stealing garden gnomes",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Thinks pigeons are spy drones and attacks them on sight",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Hasn't blinked since 2014",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Speaks only in rhymes, even during emergencies",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is secretly three raccoons in a trench coat",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Traded your identity for a lifetime supply of beans",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is a ghost, and doors slam when they're upset",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Faked their own death twice to get out of group projects",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a shrine to you in their closet, and you've never met",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Burps the alphabet at the dinner table",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Picks their teeth with their car keys",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Licks their fingers, then shakes your hand",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Sniffs every chair before sitting down",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has never used soap and says water \"is enough\"",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Keeps chewed gum on the bedpost \"for later\"",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Clips their toenails at the dinner table",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Sniffs their socks to decide if they're clean",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Puts bare feet on the airplane armrest in front of them",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Only showers on leap years",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wipes boogers under the table and calls it \"storage\"",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Shares one toothbrush with the whole family",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Hasn't trimmed their toenails in a year and calls them \"natural armor\"",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Keeps their baby teeth in a locket and wears it daily",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Saves their toenail clippings in a jar on the nightstand",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Owns exactly one pair of underwear and is proud of it",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Licks doorknobs \"to build immunity\"",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses the same sponge for the dishes and their feet",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Drinks the leftover bath water \"so it doesn't go to waste\"",
+      "size": 3,
+      "rating": "spicy"
+    }
+  ]
+}
