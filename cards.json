@@ -1,7 +1,187 @@
 {
   "format": 1,
-  "updated": "2026-12-11T19:53:18Z",
+  "updated": "2026-12-11T21:14:44Z",
   "prompts": [
+    {
+      "text": "Your Secret Santa...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The mall Santa...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Santa's head elf...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your partner for the ugly sweater contest...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your sleigh driver on Christmas Eve...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your gingerbread house building partner...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The neighbor with the biggest Christmas light display...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The relative hosting Christmas dinner...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The leader of your caroling group...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person you're snowed in with for a week...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The host of your VRChat Christmas party...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The reindeer leading the sleigh...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The stranger stuck with you at the airport on Christmas Eve...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person you're stuck under the mistletoe with...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your date to the office Christmas party...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person sharing the pull-out couch at your in-laws' for Christmas...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who spiked the eggnog...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your rebound date for the holidays...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your hot tub buddy at the ski lodge on Christmas night...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who had way too much mulled wine at the party...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The world creator behind your favorite map...",
+      "rating": "mild"
+    },
+    {
+      "text": "The artist making your custom avatar...",
+      "rating": "mild"
+    },
+    {
+      "text": "The instance owner of your Friday hangout...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your VRChat dance partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your mirror-dwelling buddy...",
+      "rating": "mild"
+    },
+    {
+      "text": "The friend calibrating your full-body tracking...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your VRChat group's event host...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your VRChat language exchange partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "The random who joins your world at 4 AM...",
+      "rating": "mild"
+    },
+    {
+      "text": "The new player you're showing around...",
+      "rating": "mild"
+    },
+    {
+      "text": "The DJ at your favorite VRChat club...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your karaoke world duet partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "The moderator of your favorite VRChat group...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your VRChat cuddle buddy...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person you fall asleep next to in VR...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The stranger sitting in your lap in the mirror world...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your VRChat partner you've never met in real life...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person who won't stop headpatting you...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your VRChat ex who's still on your friends list...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person sharing your hot tub world...",
+      "rating": "spicy"
+    },
     {
       "text": "Your new roommate...",
       "rating": "mild"
@@ -125,9 +305,609 @@
     {
       "text": "The person in the airplane seat next to you for 16 hours...",
       "rating": "spicy"
+    },
+    {
+      "text": "Your Christmas morning wake-up buddy...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The elf in charge of workshop safety...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person wrapping all your presents this year...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your new neighbor at the North Pole...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your cabin mate on a Christmas ski trip...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The babysitter for Christmas Eve...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person carving the Christmas turkey...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your new boss at Santa's workshop...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The pilot flying you home for the holidays...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your plus-one to the family Christmas dinner...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person in charge of the Christmas playlist...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The snowman who came to life in your yard...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your ice skating partner at the town rink...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The cousin you only see at Christmas...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The owner of the Christmas tree farm...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The bell ringer outside the grocery store...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your roommate for the holidays...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person running the Christmas market stall next to yours...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your teammate in the neighborhood snowball fight...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The driver of the Christmas lights bus tour...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The tech support elf fixing the naughty list...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your toboggan partner...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The chef cooking your Christmas Eve dinner...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The houseguest staying until New Year's...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person reading the kids a Christmas bedtime story...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your carpool to the family Christmas party...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person in charge of the office Christmas decorations...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your new reindeer trainer...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The narrator of your town's Christmas pageant...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The judge of the Christmas cookie bake-off...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your companion on a midnight sleigh ride...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person holding the ladder while you hang the lights...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person organizing the family gift exchange...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Santa's personal assistant...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The elf who reads every letter to Santa...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who stole the star off your tree...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your guide on a Christmas village tour...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person next to you at the kids' table...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The newest reindeer on Santa's team...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The weather forecaster promising a white Christmas...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The delivery driver bringing all your gifts...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your ugly sweater knitting instructor...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who always finds the hidden ornament first...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The leader of your Christmas Eve sledding crew...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your partner on the cookie assembly line...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The relative who dresses up as Santa every year...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The stranger sharing your table at the crowded Christmas brunch...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person playing a reindeer in the school play...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your partner in the Christmas Eve escape room...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your fellow volunteer at the toy drive...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person assembling toys with you at 2 AM on Christmas Eve...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The elf guarding the present vault...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The gift-wrapping booth worker at the mall...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who sends a 12-page Christmas newsletter...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The coworker who brings fruitcake to every party...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The ghost who visits you on Christmas Eve...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The neighbor who shovels your sidewalk...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The host of the Christmas cookie swap...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your bunkmate at the winter cabin...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The DJ at the Christmas Eve VRChat club night...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your tour guide through every VRChat Christmas world...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The avatar creator making your Santa outfit...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your partner for the VRChat Christmas dance...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person handing out gifts in a Santa avatar...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your roommate in the snow globe world...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The new kid at elf academy...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The chimney sweep checking your chimney before Christmas...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The vet who looks after Santa's reindeer...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your snow fort building partner...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person in charge of feeding the reindeer...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The relative who always shows up three hours late...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person next to you during the Christmas movie marathon...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The cashier working the Christmas Eve rush...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your business partner at the Christmas craft fair...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The backseat driver on your sleigh...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person deciding who gets the last Christmas cookie...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The tree-trimming expert you hired...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The jolly stranger in a red suit at your door...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The elf union representative...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your partner in the street's Christmas lights contest...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person writing your Christmas cards for you...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The new drummer in the family Christmas band...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who ate the cookies left out for Santa...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your rival for the last parking spot at the mall on Christmas Eve...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The neighbor whose inflatable snowman blocks your window...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who wakes the whole house at 5 AM on Christmas...",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your date to the Christmas Eve bar crawl...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person you kissed at last year's holiday party...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The tipsy Santa at the office party...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your fling from the ski resort...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The date your cousin brought home for Christmas...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person who keeps 'accidentally' standing under the mistletoe...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The ex who shows up at the family Christmas party...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person sharing your sleeping bag on the winter camping trip...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your Christmas Eve blind date...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The bartender serving the spiked hot cocoa...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person you're fake-dating to fool your family at Christmas...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The person you have to share a motel bed with on the holiday road trip...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Your partner for the couples' ugly sweater photo...",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "The elf who's been flirting with you all December...",
+      "rating": "spicy",
+      "deck": "christmas"
     }
   ],
   "white": [
+    {
+      "text": "Owns a reindeer that gives free sleigh rides",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wraps presents so neatly you feel bad opening them",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes hot cocoa with homemade marshmallows",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Puts up all the Christmas lights without complaining",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can untangle any string of fairy lights in seconds",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a crackling fireplace with a giant comfy rug",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Is on a first-name basis with Santa",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Knows every Christmas carol, harmonies included",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Builds award-winning gingerbread mansions",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes a peppermint mocha better than any coffee shop",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Shovels your driveway before you even wake up",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns a snowmobile and lets you drive it",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hosts the coziest Christmas movie marathons",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Looks incredible even in an ugly Christmas sweater",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Lingers under the mistletoe just for you",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Brings the spiked eggnog and shares the good batch",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Handles all your awkward relatives at holiday dinner",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Takes the blame when you burn the Christmas turkey",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Stuffs your stocking with cash instead of socks",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Looks great in a Santa suit, and knows it",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
     {
       "text": "Owns a Shiba Inu named Sergeant Biscuit",
       "rating": "mild"
@@ -511,9 +1291,623 @@
     {
       "text": "Will hold your hair back, no matter what",
       "rating": "spicy"
+    },
+    {
+      "text": "Gives the kind of gifts you didn't know you needed",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Remembers everyone's Christmas wish list by heart",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Bakes twelve kinds of Christmas cookies every year",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a real fireplace going all night",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns a cabin in the snowy mountains",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hand-knits you a new scarf every Christmas",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Never runs out of tape while wrapping",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has an all-access pass to Santa's workshop",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can parallel park a sleigh",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes gingerbread that's still soft in the middle",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Always has hot cider ready when you come inside",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Lets you open one present on Christmas Eve",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a voice made for Christmas carols",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns a heated sleigh with cup holders",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Knows a secret sledding hill nobody else uses",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Picks the perfect Christmas tree every single year",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gets you the gift you hinted at once in July",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hosts a Christmas party people talk about for months",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Brings homemade fudge to every gathering",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Always volunteers to do the dishes after Christmas dinner",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a giant stocking with your name on it",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Builds snowmen that look like museum sculptures",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Writes heartfelt notes in every Christmas card",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a heated driveway, so no shoveling ever",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Is best friends with a reindeer",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Plays piano for every Christmas sing-along",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has the coziest Christmas pajama collection",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Never spoils the ending of a Christmas movie",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes candy cane hot chocolate that tastes like magic",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wins every gingerbread house contest",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gets along with every single one of your relatives",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a stash of batteries for every new toy",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Remembers to buy Christmas gifts for the pets too",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gives the best hugs when it's freezing outside",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Finds every Christmas gift at half price",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns a snowblower and clears the whole street",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a heated blanket big enough for two",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Turns every Christmas disaster into a funny story",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes Christmas morning pancakes shaped like snowmen",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Knows the words to every Christmas song, even the weird ones",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gives you the window seat on the flight home for the holidays",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can wrap a bicycle so you can't tell what it is",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Takes the best Christmas family photos",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Is a ski instructor who gives free lessons",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a Christmas tree so tall it needs a ladder",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns a real horse-drawn sleigh",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Stays calm when the turkey catches fire",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Shares their advent calendar chocolates",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Leaves cookies out for Santa and saves some for you",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gets you tickets to every Christmas light show",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes the whole house smell like cinnamon all December",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Volunteers at the toy drive every year",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can fix any wobbly Christmas tree stand",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Assembles every toy without a single leftover screw",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Is the reigning neighborhood snowball fight champion",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Speaks fluent reindeer",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a cousin who works at the North Pole",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Floods the backyard into an ice rink every winter",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Shovels a heart-shaped path to your front door",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes eggnog that even eggnog haters love",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can carve a turkey like a surgeon",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a toy room that rivals Santa's workshop",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Plans a little surprise for every day of December",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a Christmas village that fills a whole room",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns matching Christmas pajamas for the whole family",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Saves you the corner piece of every Christmas dessert",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can guess every present by shaking it, but never tells",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Drives you around to see the best Christmas lights in town",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes snow forts with secret tunnels",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gives you their warmest mittens without being asked",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a dog that pulls a tiny sleigh",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can hang a wreath perfectly centered on the first try",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes homemade ornaments for everyone they love",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gets the family to stop arguing with one Christmas toast",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Tips every delivery driver extra in December",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a spare present wrapped in case someone gets forgotten",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can make a snow day feel like a vacation",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Knows the shortcut that skips all the holiday traffic",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a chimney that Santa personally approved",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Builds a gingerbread replica of your house every year",
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Looks unreasonably good in a Santa hat",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gives back rubs after a long day of holiday shopping",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Brings the good bottle to every Christmas party",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes mulled wine so good it should be illegal",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Fills your stocking with fancy chocolate and lottery tickets",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Pays for the whole family's Christmas dinner",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Rescues you from every awkward family conversation",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Will fake-date you so your family stops asking",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a hot tub on a snowy mountain",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Pulls off an elf costume with total confidence",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns a cabin with one bed and plenty of blankets",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Kisses like the clock just struck midnight",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Slips cash-filled envelopes to every relative",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Never asks how much you spent on gifts",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wins every ugly sweater contest and splits the prize",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a secret stash of candy canes just for you",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gives the most dramatic Christmas toasts",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Laughs at every one of your terrible Christmas puns",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes rum balls that are mostly rum",
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Can out-drink every uncle at the Christmas party",
+      "rating": "spicy",
+      "deck": "christmas"
     }
   ],
   "red": [
+    {
+      "text": "Starts playing Christmas music on August 1st",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Shakes every present and announces what's inside",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Leaves the Christmas lights up until July",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sings every carol half a second behind everyone else",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wraps every gift in 40 layers of duct tape",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wears a light-up reindeer sweater to funerals",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Still believes in Santa and writes him angry letters",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gifts everyone the same fruitcake every year, and it's from 1987",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Is banned from every mall for wrestling the Santa",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a naughty-or-nice list on everyone, and you're on it",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Owns an Elf on the Shelf that moves even when nobody touches it",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Stole a reindeer from a petting zoo and named it Kevin",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Lives in a life-size gingerbread house and bites guests who nibble",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Drinks eggnog from the carton and leaves backwash \"for flavor\"",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Licks every candy cane in the box, then puts them back",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Toots Jingle Bells on command at family dinners",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wears mistletoe on their belt buckle all December",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps last year's turkey carcass in the freezer \"for memories\"",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Dresses as Santa and climbs down strangers' chimneys uninvited",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
     {
       "text": "Chews ice loudly at all times",
       "size": 1,
@@ -858,6 +2252,606 @@
       "text": "Drinks the leftover bath water \"so it doesn't go to waste\"",
       "size": 3,
       "rating": "spicy"
+    },
+    {
+      "text": "Puts the Christmas tree up in September",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hums Christmas songs through every conversation",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Eats the whole advent calendar on December 1st",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Leaves the star on the tree crooked \"for character\"",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Re-gifts presents back to the person who gave them",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Narrates every gift they open in a movie trailer voice",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Leaves wrapping paper all over the floor until January",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Only eats the frosting off Christmas cookies",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wears jingle bells on their shoes all December",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Names every snowman and cries when they melt",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Rates every gift out loud from 1 to 10",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Takes 20 minutes to unwrap each present, saving the paper",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Puts tinsel on absolutely everything, all year",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Plays the same Christmas song on repeat for six hours",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Tells you what they got you before you open it",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wears a different Christmas sweater every day of December",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hogs the warmest spot by the fire",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Starts the Christmas countdown in January",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Runs a fake snow machine inside the house",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Puts a Santa hat on every houseplant",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Only gives gift cards, all to the same store",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wraps gifts in last year's newspaper",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps the reindeer decorations up as \"year-round friends\"",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Gives everyone a whoopee cushion for Christmas",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sings \"Jingle Bells\" with their own lyrics about you",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Eats candy canes crunching as loudly as possible",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Insists the fake tree smells just like a real one",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Turns every gift exchange into a three-hour game show",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sends you a bill for your half of the Christmas tree",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Peeks at every present and rewraps them badly",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hires a choir to sing outside at 6 AM on Christmas",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Decorates your car with lights that won't turn off",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Brings a live goose to Christmas dinner, as a guest",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Turns the thermostat down to 50 to \"keep it festive\"",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes everyone wear matching onesies, grandparents included",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has 400 inflatable Santas on the front lawn",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Corrects everyone's carol lyrics mid-song",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Cancels Christmas if it doesn't snow",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a spreadsheet ranking who gave the worst gift",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Blasts Christmas music at 3 AM",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes everyone open gifts in alphabetical order",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a real reindeer in a studio apartment",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sets the tree on fire every year \"for tradition\"",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hosts a mandatory six-hour Christmas talent show",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Won't take the tree down until every needle has fallen",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Eats the Christmas ham with bare hands, straight off the bone",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Returns every gift you give them, with the receipt stapled to a note",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Brought a karaoke machine to the candlelight carol concert",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Booby-traps the chimney to catch Santa",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Tells the kids that Santa was arrested",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hides the presents so well they're found in July",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Kidnapped a mall Santa \"to save Christmas\"",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has a basement full of elves who have \"always been there\"",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Believes they're the real Santa and has hired a lawyer",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sent out Christmas cards with a photo of you sleeping",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Replaced the star on the tree with a security camera",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has been on the naughty list for 30 years straight",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Trained a reindeer to charge at carolers",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Lives inside a snow globe and won't explain how",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Glued every ornament to the tree permanently",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Banned Christmas after losing a gingerbread contest",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hasn't washed their lucky Christmas sweater since 2009",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Steals one ornament from every house they visit",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Calls Santa's hotline every day to report on you",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Built a gingerbread house big enough to live in, and moved in",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Has 37 creepy elf dolls, all facing your bed",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Mailed themselves to your house in a giant present box",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Celebrates Christmas every day, and has for eleven years",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Tries to gift-wrap the cat every year",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Reads the entire Christmas card list out loud, addresses included",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Eats the cookies left out for Santa and blames the kids",
+      "size": 1,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sneaks out at night to unplug the neighbors' Christmas lights",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hires a Santa to follow you around all December",
+      "size": 3,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Reports carolers to the police for \"suspicious singing\"",
+      "size": 2,
+      "rating": "mild",
+      "deck": "christmas"
+    },
+    {
+      "text": "Licks the gingerbread house to \"claim\" it",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Burps the first line of every Christmas carol",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Drinks the eggnog straight from the punch bowl",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Uses the tree skirt as a napkin",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Kisses everyone under the mistletoe, including the dog",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Is tipsy at Christmas brunch by 9 AM",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Scratches their back with a candy cane, then eats it",
+      "size": 1,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Toasts with mulled wine until they cry about their ex",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wears a Santa bikini to the family Christmas dinner",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Farts on the sleigh ride and blames the reindeer",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Spikes the kids' hot chocolate \"by accident\"",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Leaves toenail clippings in your stocking as a joke",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Brings their ex as their plus-one to Christmas dinner",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Wears their Christmas stocking as an actual sock all month",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Makes out with the mall Santa every year",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Hangs their underwear on the tree as ornaments",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Sleeps under the Christmas tree in only a bow",
+      "size": 2,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Unwraps presents with their teeth, including yours",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Drinks melted snowman water and calls it artisanal",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Throws up in the gingerbread house every Christmas",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Proposed to the mall Santa, and he said yes",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Licks frost off the car windows \"for tradition\"",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Uses the turkey as a hand puppet at dinner",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Pees yellow snow designs \"to give the snowmen color\"",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Keeps a jar of everyone's half-sucked candy canes",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
+    },
+    {
+      "text": "Showed up to the office party in a Santa suit and nothing else",
+      "size": 3,
+      "rating": "spicy",
+      "deck": "christmas"
     }
   ]
 }
