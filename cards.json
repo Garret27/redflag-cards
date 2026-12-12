@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-11T21:14:44Z",
+  "updated": "2026-12-12T11:26:09Z",
   "prompts": [
     {
       "text": "Your Secret Santa...",
@@ -805,6 +805,606 @@
       "text": "The elf who's been flirting with you all December...",
       "rating": "spicy",
       "deck": "christmas"
+    },
+    {
+      "text": "The barista who spells your name wrong...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your driving instructor...",
+      "rating": "mild"
+    },
+    {
+      "text": "The stranger who found your lost wallet...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your substitute teacher...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person guarding your stuff at the beach...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new coworker on the night shift...",
+      "rating": "mild"
+    },
+    {
+      "text": "The tour guide on your dream vacation...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your skydiving instructor...",
+      "rating": "mild"
+    },
+    {
+      "text": "The zookeeper letting you hold the snake...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your partner in a three-legged race...",
+      "rating": "mild"
+    },
+    {
+      "text": "The judge of your baking contest...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your bodyguard for the day...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person cutting your birthday cake...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your scuba diving buddy...",
+      "rating": "mild"
+    },
+    {
+      "text": "The mechanic fixing your brakes...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your job interviewer...",
+      "rating": "mild"
+    },
+    {
+      "text": "The magician who picked you from the crowd...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your partner for the zombie apocalypse...",
+      "rating": "mild"
+    },
+    {
+      "text": "The stranger who just moved into your basement...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new personal trainer...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person holding the ladder for you...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your trivia night teammate...",
+      "rating": "mild"
+    },
+    {
+      "text": "The real estate agent selling you a haunted house...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your tattoo artist...",
+      "rating": "mild"
+    },
+    {
+      "text": "The astronaut sharing your space capsule...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your getaway driver...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person who bought the house across the street...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your beekeeping mentor...",
+      "rating": "mild"
+    },
+    {
+      "text": "The referee of your championship game...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your long-lost twin...",
+      "rating": "mild"
+    },
+    {
+      "text": "The librarian who knows what you checked out...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your ghost-hunting partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "The new king or queen of your country...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your dog walker...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person picking the music on a 10-hour drive...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your escape room teammate...",
+      "rating": "mild"
+    },
+    {
+      "text": "The pharmacist reading your prescription...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your paintball team captain...",
+      "rating": "mild"
+    },
+    {
+      "text": "The hotel manager at your dream resort...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new accountant...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person teaching you to ride a horse...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your rival at the chili cook-off...",
+      "rating": "mild"
+    },
+    {
+      "text": "The firefighter carrying you out the window...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your pottery class partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "The stranger who wants to trade seats on the train...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your karate sensei...",
+      "rating": "mild"
+    },
+    {
+      "text": "The delivery driver who knows your whole routine...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your fellow castaway on a desert island...",
+      "rating": "mild"
+    },
+    {
+      "text": "The wizard offering to teach you magic...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your sidekick, now that you're a superhero...",
+      "rating": "mild"
+    },
+    {
+      "text": "The superhero assigned to your neighborhood...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your bank robbery negotiator...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person directing the movie of your life...",
+      "rating": "mild"
+    },
+    {
+      "text": "The actor playing you in that movie...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new neighbor with the suspiciously tall fence...",
+      "rating": "mild"
+    },
+    {
+      "text": "The chef at a restaurant with no menu...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your tandem bike partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person sitting behind you at the movies...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your fantasy dungeon party's healer...",
+      "rating": "mild"
+    },
+    {
+      "text": "The fortune teller who looked worried...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your guild leader...",
+      "rating": "mild"
+    },
+    {
+      "text": "The voice on your GPS, now a real person...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your lawyer in a very important trial...",
+      "rating": "mild"
+    },
+    {
+      "text": "The only other person at the bus stop...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your square dancing partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "The host of the game show you're on...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new language teacher...",
+      "rating": "mild"
+    },
+    {
+      "text": "The caretaker of the cemetery next door...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your bowling team's newest member...",
+      "rating": "mild"
+    },
+    {
+      "text": "The time traveler who says you two are friends...",
+      "rating": "mild"
+    },
+    {
+      "text": "The stranger who sat down at your picnic...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person running the roller coaster...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your fishing buddy at sunrise...",
+      "rating": "mild"
+    },
+    {
+      "text": "The alien sent to learn about humans from you...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your house sitter for a month...",
+      "rating": "mild"
+    },
+    {
+      "text": "The stranger who waves at you every morning...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new book club host...",
+      "rating": "mild"
+    },
+    {
+      "text": "The only person awake on the night bus...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your world's most enthusiastic visitor...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person who adopted your old avatar...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your VRChat photographer...",
+      "rating": "mild"
+    },
+    {
+      "text": "The friend who always joins on you...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your new VRChat roommate...",
+      "rating": "mild"
+    },
+    {
+      "text": "The quiet one in the corner of the world...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your mini golf rival in VR...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person who built a world just for you...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s new roommate...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s evil twin...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s personal assistant...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s childhood best friend...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s new business partner...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s biggest fan...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s wedding DJ...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s arch-nemesis...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s imaginary friend...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s replacement in the friend group...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s stunt double...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s life coach...",
+      "rating": "mild"
+    },
+    {
+      "text": "$PLAYERNAME$'s new next-door neighbor...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person writing $PLAYERNAME$'s biography...",
+      "rating": "mild"
+    },
+    {
+      "text": "The one person who can beat $PLAYERNAME$ at anything...",
+      "rating": "mild"
+    },
+    {
+      "text": "The stranger who says they know $PLAYERNAME$...",
+      "rating": "mild"
+    },
+    {
+      "text": "The clone of $PLAYERNAME$ that escaped the lab...",
+      "rating": "mild"
+    },
+    {
+      "text": "The new manager of the $PLAYERNAME$ fan club...",
+      "rating": "mild"
+    },
+    {
+      "text": "The lawyer defending $PLAYERNAME$ in court...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person $PLAYERNAME$ insists you have to meet...",
+      "rating": "mild"
+    },
+    {
+      "text": "The bodyguard $PLAYERNAME$ hired for you...",
+      "rating": "mild"
+    },
+    {
+      "text": "The detective investigating $PLAYERNAME$...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person stuck on a boat with you and $PLAYERNAME$...",
+      "rating": "mild"
+    },
+    {
+      "text": "The third roommate living with you and $PLAYERNAME$...",
+      "rating": "mild"
+    },
+    {
+      "text": "The babysitter you and $PLAYERNAME$ both fired...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person teaching $PLAYERNAME$ how to drive...",
+      "rating": "mild"
+    },
+    {
+      "text": "The chef cooking for you and $PLAYERNAME$ tonight...",
+      "rating": "mild"
+    },
+    {
+      "text": "The person $PLAYERNAME$ picked to be your blind date...",
+      "rating": "mild"
+    },
+    {
+      "text": "The ghost haunting $PLAYERNAME$'s house...",
+      "rating": "mild"
+    },
+    {
+      "text": "The roommate $PLAYERNAME$ warned you about...",
+      "rating": "mild"
+    },
+    {
+      "text": "Your bandmate, replacing $PLAYERNAME$...",
+      "rating": "mild"
+    },
+    {
+      "text": "The wizard who turned $PLAYERNAME$ into a frog...",
+      "rating": "mild"
+    },
+    {
+      "text": "The date $PLAYERNAME$ set you up on as a joke...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person who slid into your DMs at 3 AM...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your ex's new partner...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your rebound after a very bad breakup...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The bartender who cut you off...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The stranger you woke up married to in Las Vegas...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your one-bed-left hotel roommate...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The nude beach lifeguard...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your swimsuit model drawing class partner...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The doctor about to say \"this might feel cold\"...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your skinny-dipping lookout...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person you made eye contact with through a bathroom stall gap...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The date who brought their ex along...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your bachelor party planner...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person on the other side of the thin apartment wall...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your waxing appointment specialist...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The hot stranger at the laundromat...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The wrong person you just sent that text to...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your new sugar parent...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person who walked in while you were on the toilet...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The date who suggested \"my place\" in the first five minutes...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your spin-the-bottle result...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The cute cashier who saw everything you bought...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your fake partner for the family dinner...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The portable toilet attendant at the festival...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your hangover buddy...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person who just matched with you and $PLAYERNAME$...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The person in the hot tub when you got there...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The nurse holding the very long needle...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your VRChat crush who finally unmuted...",
+      "rating": "spicy"
+    },
+    {
+      "text": "The stranger buying you drinks in a VR club...",
+      "rating": "spicy"
+    },
+    {
+      "text": "Your drunk Uber passenger...",
+      "rating": "spicy"
     }
   ],
   "white": [
@@ -1791,6 +2391,2606 @@
       "text": "Can out-drink every uncle at the Christmas party",
       "rating": "spicy",
       "deck": "christmas"
+    },
+    {
+      "text": "Owns a treehouse with working Wi-Fi and a slide",
+      "rating": "mild"
+    },
+    {
+      "text": "Can open any jar on the first try",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a pet penguin with excellent manners",
+      "rating": "mild"
+    },
+    {
+      "text": "Always lets you pick the movie",
+      "rating": "mild"
+    },
+    {
+      "text": "Invented a pillow that's cold on both sides",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes soup that cures heartbreak",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows exactly when you need a hug",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a secret menu at every restaurant",
+      "rating": "mild"
+    },
+    {
+      "text": "Is best friends with the entire fire department",
+      "rating": "mild"
+    },
+    {
+      "text": "Can whistle in perfect four-part harmony",
+      "rating": "mild"
+    },
+    {
+      "text": "Wakes you up by gently playing the harp",
+      "rating": "mild"
+    },
+    {
+      "text": "Has never once said \"we need to talk\"",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a food truck and parks it at your house",
+      "rating": "mild"
+    },
+    {
+      "text": "Can assemble furniture without the instructions",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives you the window seat every time",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a trampoline room",
+      "rating": "mild"
+    },
+    {
+      "text": "Finds twenty dollars on the ground every single day",
+      "rating": "mild"
+    },
+    {
+      "text": "Sends you a photo of their dog every morning",
+      "rating": "mild"
+    },
+    {
+      "text": "Can land a paper airplane on any target",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a spare hoodie just for you",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows how to say \"thank you\" in 60 languages",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a tiny horse that delivers snacks",
+      "rating": "mild"
+    },
+    {
+      "text": "Tells incredible bedtime stories",
+      "rating": "mild"
+    },
+    {
+      "text": "Can hold a plank for an hour while chatting with you",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a basement full of pinball machines",
+      "rating": "mild"
+    },
+    {
+      "text": "Always kills the spider, or politely walks it outside",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes their own ice cream in 40 flavors",
+      "rating": "mild"
+    },
+    {
+      "text": "Got you a star named after you",
+      "rating": "mild"
+    },
+    {
+      "text": "Can do a perfect backflip on request",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a treasure map that turned out to be real",
+      "rating": "mild"
+    },
+    {
+      "text": "Never lets your drink go empty",
+      "rating": "mild"
+    },
+    {
+      "text": "Remembers the names of all your childhood pets",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a bakery that only bakes your favorite things",
+      "rating": "mild"
+    },
+    {
+      "text": "Can predict the weather with their knee, always right",
+      "rating": "mild"
+    },
+    {
+      "text": "Once returned a lost puppy and got knighted for it",
+      "rating": "mild"
+    },
+    {
+      "text": "Will wait in any line for you",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a garage full of free power tools",
+      "rating": "mild"
+    },
+    {
+      "text": "Writes you a theme song and performs it live",
+      "rating": "mild"
+    },
+    {
+      "text": "Can read a whole book to you in funny voices",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a private cinema with reclining beds",
+      "rating": "mild"
+    },
+    {
+      "text": "Always texts \"home safe\" without being asked",
+      "rating": "mild"
+    },
+    {
+      "text": "Can tame a goose",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a rescue donkey named Kevin who loves everyone",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns the world's softest blanket and shares it",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets every group photo right in one take",
+      "rating": "mild"
+    },
+    {
+      "text": "Can guess any present by shaking the box, but acts surprised",
+      "rating": "mild"
+    },
+    {
+      "text": "Always brings enough for everyone",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a family lasagna recipe worth fighting for",
+      "rating": "mild"
+    },
+    {
+      "text": "Built a robot that folds laundry",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows every shortcut in the city",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a laugh that makes strangers laugh",
+      "rating": "mild"
+    },
+    {
+      "text": "Can make a five-star meal out of gas station food",
+      "rating": "mild"
+    },
+    {
+      "text": "Donates half their paycheck to baby seals",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the reigning world champion of hide and seek",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a submarine with a cozy reading corner",
+      "rating": "mild"
+    },
+    {
+      "text": "Has perfect handwriting, even on a moving bus",
+      "rating": "mild"
+    },
+    {
+      "text": "Once talked a bear out of a campsite",
+      "rating": "mild"
+    },
+    {
+      "text": "Plays every instrument, including the triangle, beautifully",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives a standing ovation when you enter a room",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a closet that leads to a magical snowy forest",
+      "rating": "mild"
+    },
+    {
+      "text": "Can heal a sunburn with one compliment",
+      "rating": "mild"
+    },
+    {
+      "text": "Is on first-name terms with the Moon",
+      "rating": "mild"
+    },
+    {
+      "text": "Always saves you the corner brownie",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a hammock factory and tests the products with you",
+      "rating": "mild"
+    },
+    {
+      "text": "Can teach anyone to dance in ten minutes",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a spaceship, and it's fully insured",
+      "rating": "mild"
+    },
+    {
+      "text": "Never skips a mirror world group photo",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes free custom avatars for all their friends",
+      "rating": "mild"
+    },
+    {
+      "text": "Has full-body tracking that never drifts",
+      "rating": "mild"
+    },
+    {
+      "text": "Optimizes their avatar to Excellent",
+      "rating": "mild"
+    },
+    {
+      "text": "Always has a perfectly clear microphone",
+      "rating": "mild"
+    },
+    {
+      "text": "Built a cozy world with zero lag",
+      "rating": "mild"
+    },
+    {
+      "text": "Never blocks the mirror",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a dragon that only breathes confetti",
+      "rating": "mild"
+    },
+    {
+      "text": "Can parallel park a pirate ship",
+      "rating": "mild"
+    },
+    {
+      "text": "Is owed a favor by every wizard in town",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a money tree, and it's in season",
+      "rating": "mild"
+    },
+    {
+      "text": "Brings homemade dumplings to every emergency",
+      "rating": "mild"
+    },
+    {
+      "text": "Can rewind any awkward moment by five seconds",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps your secrets, even from themselves",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a butler who calls you \"Legend\"",
+      "rating": "mild"
+    },
+    {
+      "text": "Will learn your favorite game just to lose to you",
+      "rating": "mild"
+    },
+    {
+      "text": "Can turn any bad day into a picnic",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a moat with friendly ducks in it",
+      "rating": "mild"
+    },
+    {
+      "text": "Got a perfect score on every test, then helped you study",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the only person who reads the terms and conditions",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a portal gun and uses it to fetch snacks",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a nap room in their office and gave you a key",
+      "rating": "mild"
+    },
+    {
+      "text": "Can win any claw machine on the first try",
+      "rating": "mild"
+    },
+    {
+      "text": "Once built a hospital for injured butterflies",
+      "rating": "mild"
+    },
+    {
+      "text": "Apologizes first, and means it",
+      "rating": "mild"
+    },
+    {
+      "text": "Has the good kind of haunted house, with a ghost who cooks",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught $PLAYERNAME$ everything they know",
+      "rating": "mild"
+    },
+    {
+      "text": "Saved $PLAYERNAME$ from a shark and never brags about it",
+      "rating": "mild"
+    },
+    {
+      "text": "Has $PLAYERNAME$'s full blessing",
+      "rating": "mild"
+    },
+    {
+      "text": "Lets $PLAYERNAME$ win at everything, just to be nice",
+      "rating": "mild"
+    },
+    {
+      "text": "Pays $PLAYERNAME$ to say nice things about you",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes better pancakes than $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ to finally be on time",
+      "rating": "mild"
+    },
+    {
+      "text": "Can do a flawless impression of $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the only person who can make $PLAYERNAME$ laugh on command",
+      "rating": "mild"
+    },
+    {
+      "text": "Bought $PLAYERNAME$ a pony, and has one left for you",
+      "rating": "mild"
+    },
+    {
+      "text": "Won a dance battle against $PLAYERNAME$ and stayed humble",
+      "rating": "mild"
+    },
+    {
+      "text": "Donated a kidney to $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Once carried $PLAYERNAME$ home through a blizzard",
+      "rating": "mild"
+    },
+    {
+      "text": "Has $PLAYERNAME$ on speed dial for emergencies",
+      "rating": "mild"
+    },
+    {
+      "text": "Will fight $PLAYERNAME$ for your honor",
+      "rating": "mild"
+    },
+    {
+      "text": "Named a star after $PLAYERNAME$, and a whole galaxy after you",
+      "rating": "mild"
+    },
+    {
+      "text": "Throws $PLAYERNAME$ a surprise party every month",
+      "rating": "mild"
+    },
+    {
+      "text": "Is $PLAYERNAME$'s favorite person in the world",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ to apologize to you",
+      "rating": "mild"
+    },
+    {
+      "text": "Trained a parrot to cheer for $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Beat $PLAYERNAME$ at arm wrestling with one pinky",
+      "rating": "mild"
+    },
+    {
+      "text": "Baked a life-size cake of $PLAYERNAME$, and it was delicious",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a recommendation letter signed by $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Laughs at $PLAYERNAME$'s jokes so you don't have to",
+      "rating": "mild"
+    },
+    {
+      "text": "Can always find $PLAYERNAME$ when nobody else can",
+      "rating": "mild"
+    },
+    {
+      "text": "Built $PLAYERNAME$ a house and is starting on yours",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ out of a pyramid scheme",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a butt that has won regional awards",
+      "rating": "spicy"
+    },
+    {
+      "text": "Looks even better with the lights on",
+      "rating": "spicy"
+    },
+    {
+      "text": "Kisses like it's the end of a movie",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will fake an emergency call to rescue you from a bad date",
+      "rating": "spicy"
+    },
+    {
+      "text": "Owns silk sheets and actually washes them",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a voice that should be illegal before midnight",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will hide the evidence and bring a snack for the drive",
+      "rating": "spicy"
+    },
+    {
+      "text": "Looks amazing in absolutely nothing, or so the reviews say",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has never had morning breath in their life",
+      "rating": "spicy"
+    },
+    {
+      "text": "Tells your ex exactly what everyone else is thinking",
+      "rating": "spicy"
+    },
+    {
+      "text": "Gives massages that end in a great nap",
+      "rating": "spicy"
+    },
+    {
+      "text": "Holds their liquor, and yours, and your purse",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can open a bottle of wine with a shoe",
+      "rating": "spicy"
+    },
+    {
+      "text": "Strips the bed and makes it again before you wake up",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will drunk-text your crush for you, and it works",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has an onsen at home and a strict no-peeking policy",
+      "rating": "spicy"
+    },
+    {
+      "text": "Looks like a romance novel cover, wind included",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can twerk in perfect time with classical music",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has farts that smell like vanilla",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will hold it on a 12-hour road trip so you never have to stop",
+      "rating": "spicy"
+    },
+    {
+      "text": "Always brings extra toilet paper to the festival",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a wine cellar bigger than your house",
+      "rating": "spicy"
+    },
+    {
+      "text": "Flirts with the cops until the ticket disappears",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will lie to your mom for you with a straight face",
+      "rating": "spicy"
+    },
+    {
+      "text": "Deletes your browser history when you die",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can undo a bra, a zipper and a bomb with one hand",
+      "rating": "spicy"
+    },
+    {
+      "text": "Is a ten in person and an eleven in VR",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a pole in the living room and gives free lessons",
+      "rating": "spicy"
+    },
+    {
+      "text": "Told $PLAYERNAME$ you were out of everyone's league",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has blackmail on $PLAYERNAME$ and is willing to share",
+      "rating": "spicy"
+    },
+    {
+      "text": "Out-drank $PLAYERNAME$ and still remembered everyone's coat",
+      "rating": "spicy"
+    },
+    {
+      "text": "Makes grilled cheese that brings people to tears",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a spice rack organized by mood",
+      "rating": "mild"
+    },
+    {
+      "text": "Can flip a pancake over a chandelier and catch it",
+      "rating": "mild"
+    },
+    {
+      "text": "Grows strawberries the size of your fist",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a vending machine that's always free",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes hot sauce that's actually the right amount of hot",
+      "rating": "mild"
+    },
+    {
+      "text": "Always orders dessert so you don't have to ask for a bite",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a chocolate fountain instead of a kitchen sink",
+      "rating": "mild"
+    },
+    {
+      "text": "Can tell when an avocado is ripe from across the store",
+      "rating": "mild"
+    },
+    {
+      "text": "Packs you a lunch with a little note in it",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes ramen from scratch on rainy days",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a cheese cave and gives guided tours",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a pizza oven in the living room",
+      "rating": "mild"
+    },
+    {
+      "text": "Can peel an orange in one perfect spiral",
+      "rating": "mild"
+    },
+    {
+      "text": "Cooks breakfast for dinner whenever you're sad",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows the taco truck's secret schedule",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a drawer full of every dipping sauce ever made",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes iced coffee that fixes your whole personality",
+      "rating": "mild"
+    },
+    {
+      "text": "Brings a charcuterie board to casual hangouts",
+      "rating": "mild"
+    },
+    {
+      "text": "Can make popcorn without a single burnt kernel",
+      "rating": "mild"
+    },
+    {
+      "text": "Won a pie-eating contest and shared the trophy pie",
+      "rating": "mild"
+    },
+    {
+      "text": "Grills in the snow and calls it \"barbecue weather\"",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a honey pot that never runs out",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives you the crispy piece from the corner of the lasagna",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes dumplings shaped like your favorite animals",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows which watermelon is the good one",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a secret handshake with the sushi chef",
+      "rating": "mild"
+    },
+    {
+      "text": "Bakes fresh bread and lets you smell it first",
+      "rating": "mild"
+    },
+    {
+      "text": "Cuts your sandwich diagonally without being told",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a soda fountain with 80 flavors",
+      "rating": "mild"
+    },
+    {
+      "text": "Never finishes the snacks without buying more",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a marshmallow launcher and perfect aim",
+      "rating": "mild"
+    },
+    {
+      "text": "Can turn leftovers into something better than the original",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes soup when you have even a tiny cough",
+      "rating": "mild"
+    },
+    {
+      "text": "Grew a pumpkin big enough to live in",
+      "rating": "mild"
+    },
+    {
+      "text": "Will share the recipe, including the secret ingredient",
+      "rating": "mild"
+    },
+    {
+      "text": "Has an ice cream truck that answers to a whistle",
+      "rating": "mild"
+    },
+    {
+      "text": "Remembers that you hate pickles and takes yours",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a lemonade stand that became a billion-dollar company",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a corgi who can open doors for you",
+      "rating": "mild"
+    },
+    {
+      "text": "Runs a retirement home for old circus elephants",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a cat that actually comes when called",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a goldfish that's been alive for 30 years",
+      "rating": "mild"
+    },
+    {
+      "text": "Rides a friendly moose to work",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets mail delivered by a very polite owl",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a duck who wears tiny raincoats",
+      "rating": "mild"
+    },
+    {
+      "text": "Raised a litter of kittens in their hoodie pocket",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows every dog in the neighborhood by name",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a pig that finds truffles and shares them",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a capybara who lives in their hot spring",
+      "rating": "mild"
+    },
+    {
+      "text": "Was accepted into a pod of dolphins",
+      "rating": "mild"
+    },
+    {
+      "text": "Trained a squirrel to bring back lost keys",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a Great Dane who thinks it's a lap dog",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a llama with a college fund",
+      "rating": "mild"
+    },
+    {
+      "text": "Speaks fluent cat and settles their disputes",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a hedgehog with its own tiny couch",
+      "rating": "mild"
+    },
+    {
+      "text": "Adopts every senior dog at the shelter",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught a crow to bring you shiny gifts",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a bee colony that makes honey just for you",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns an alpaca farm and knits you socks",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a turtle who gives surprisingly good advice",
+      "rating": "mild"
+    },
+    {
+      "text": "Once delivered a baby giraffe during a thunderstorm",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps dog treats on them at all times",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a sloth that hugs on command",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets followed home by kittens every week",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a bunny who's a licensed therapist",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a ferret that can find anything you lost",
+      "rating": "mild"
+    },
+    {
+      "text": "Convinced the local raccoons to take out the trash",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a horse who's faster than rush hour traffic",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a ski lodge with a roaring fireplace",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a bathtub with a view of the mountains",
+      "rating": "mild"
+    },
+    {
+      "text": "Lives in a lighthouse with a spiral slide",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a house where every room is the perfect temperature",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a houseboat and waves at everyone",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a hidden room full of beanbags",
+      "rating": "mild"
+    },
+    {
+      "text": "Lives above a bakery and gets the first croissants",
+      "rating": "mild"
+    },
+    {
+      "text": "Has an indoor rainforest with free-roaming butterflies",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a windmill that also makes cotton candy",
+      "rating": "mild"
+    },
+    {
+      "text": "Built a blanket fort with a second floor",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a vineyard, an orchard and a very nice gate",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a rooftop with a telescope and free cocoa",
+      "rating": "mild"
+    },
+    {
+      "text": "Lives in a tiny house that's bigger on the inside",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a walk-in closet with a snack bar",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a bowling alley and waives the shoe fee",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a fireplace that opens into a secret lounge",
+      "rating": "mild"
+    },
+    {
+      "text": "Lives next to the beach and never complains about sand",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a bathroom with heated floors and heated towels",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a planetarium and narrates it in a soothing voice",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a pool shaped like a guitar",
+      "rating": "mild"
+    },
+    {
+      "text": "Lives in a castle but still uses coasters",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a mini golf course with a real volcano",
+      "rating": "mild"
+    },
+    {
+      "text": "Has an elevator with excellent music",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a drive-in theater and lets you pick every film",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a hallway made for sock sliding",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a hammock in every room",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns the last video rental store on Earth",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a garage band that's actually good",
+      "rating": "mild"
+    },
+    {
+      "text": "Lives in a treetop village connected by rope bridges",
+      "rating": "mild"
+    },
+    {
+      "text": "Can juggle chainsaws but chooses not to near you",
+      "rating": "mild"
+    },
+    {
+      "text": "Was the fastest kid in school and still is",
+      "rating": "mild"
+    },
+    {
+      "text": "Can hold their breath for nine minutes",
+      "rating": "mild"
+    },
+    {
+      "text": "Once caught a foul ball and gave it to a kid",
+      "rating": "mild"
+    },
+    {
+      "text": "Can climb a tree in flip-flops",
+      "rating": "mild"
+    },
+    {
+      "text": "Skates like the ice owes them a favor",
+      "rating": "mild"
+    },
+    {
+      "text": "Can throw a frisbee around a corner",
+      "rating": "mild"
+    },
+    {
+      "text": "Finished a marathon, then went back to walk with the last runner",
+      "rating": "mild"
+    },
+    {
+      "text": "Surfs at sunrise and makes it look easy",
+      "rating": "mild"
+    },
+    {
+      "text": "Knocked out a shark with a compliment",
+      "rating": "mild"
+    },
+    {
+      "text": "Can dunk, and lets you get the assist",
+      "rating": "mild"
+    },
+    {
+      "text": "Beat a chess grandmaster while making a sandwich",
+      "rating": "mild"
+    },
+    {
+      "text": "Can moonwalk up a flight of stairs",
+      "rating": "mild"
+    },
+    {
+      "text": "Holds the world record for longest high five",
+      "rating": "mild"
+    },
+    {
+      "text": "Can skip a stone all the way across the lake",
+      "rating": "mild"
+    },
+    {
+      "text": "Rode a unicycle across the country for charity",
+      "rating": "mild"
+    },
+    {
+      "text": "Can do the splits in jeans",
+      "rating": "mild"
+    },
+    {
+      "text": "Plays ping pong with both hands at once",
+      "rating": "mild"
+    },
+    {
+      "text": "Once won a tug of war alone",
+      "rating": "mild"
+    },
+    {
+      "text": "Can throw a perfect spiral with their eyes closed",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught an entire village to swim",
+      "rating": "mild"
+    },
+    {
+      "text": "Can solve a puzzle cube behind their back",
+      "rating": "mild"
+    },
+    {
+      "text": "Has never lost a game of rock paper scissors",
+      "rating": "mild"
+    },
+    {
+      "text": "Can cartwheel out of any conversation",
+      "rating": "mild"
+    },
+    {
+      "text": "Catches everything you drop before it hits the floor",
+      "rating": "mild"
+    },
+    {
+      "text": "Can outrun a bus and has, for you",
+      "rating": "mild"
+    },
+    {
+      "text": "Parachutes into parties exactly on time",
+      "rating": "mild"
+    },
+    {
+      "text": "Won gold in synchronized swimming, alone somehow",
+      "rating": "mild"
+    },
+    {
+      "text": "Can walk in heels on cobblestones",
+      "rating": "mild"
+    },
+    {
+      "text": "Can draw a perfect circle freehand",
+      "rating": "mild"
+    },
+    {
+      "text": "Painted your portrait and made you look amazing",
+      "rating": "mild"
+    },
+    {
+      "text": "Writes poems that don't make you cringe",
+      "rating": "mild"
+    },
+    {
+      "text": "Carved an ice sculpture of your dog",
+      "rating": "mild"
+    },
+    {
+      "text": "Can sing the high note and the low note at the same time",
+      "rating": "mild"
+    },
+    {
+      "text": "Designs their own clothes and makes you one of each",
+      "rating": "mild"
+    },
+    {
+      "text": "Plays saxophone on the balcony at golden hour",
+      "rating": "mild"
+    },
+    {
+      "text": "Can knit a scarf during a single movie",
+      "rating": "mild"
+    },
+    {
+      "text": "Wrote a bestselling novel and you're the hero",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes stop-motion movies starring your old toys",
+      "rating": "mild"
+    },
+    {
+      "text": "Can do every cartoon voice from your childhood",
+      "rating": "mild"
+    },
+    {
+      "text": "Builds sandcastles with working drawbridges",
+      "rating": "mild"
+    },
+    {
+      "text": "Can throw clay into a perfect mug in one minute",
+      "rating": "mild"
+    },
+    {
+      "text": "Composed a lullaby that works on adults",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a tattoo that's actually funny and well drawn",
+      "rating": "mild"
+    },
+    {
+      "text": "Does calligraphy on your grocery list",
+      "rating": "mild"
+    },
+    {
+      "text": "Can tap dance on any surface",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes shadow puppets with real character development",
+      "rating": "mild"
+    },
+    {
+      "text": "Plays piano in airports to calm everyone down",
+      "rating": "mild"
+    },
+    {
+      "text": "Directed a movie that made your dad cry",
+      "rating": "mild"
+    },
+    {
+      "text": "Can fold a dollar bill into a working bicycle",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught a choir of grandmas to rap",
+      "rating": "mild"
+    },
+    {
+      "text": "Paints murals over every ugly wall in town",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a podcast people actually want to listen to",
+      "rating": "mild"
+    },
+    {
+      "text": "Can make a puppet that looks just like you",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a working jukebox with every song ever",
+      "rating": "mild"
+    },
+    {
+      "text": "Does a spot-on impression of your boss",
+      "rating": "mild"
+    },
+    {
+      "text": "Can harmonize with a car alarm",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows first aid, second aid and third aid",
+      "rating": "mild"
+    },
+    {
+      "text": "Reads the instructions and then explains them kindly",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a jacket with snacks in every pocket",
+      "rating": "mild"
+    },
+    {
+      "text": "Always knows which exit to take",
+      "rating": "mild"
+    },
+    {
+      "text": "Can open a stuck window with a gentle pep talk",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows how to fold a map back up",
+      "rating": "mild"
+    },
+    {
+      "text": "Can untangle any headphones in ten seconds",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps an umbrella big enough for six people",
+      "rating": "mild"
+    },
+    {
+      "text": "Carries jumper cables and a good attitude",
+      "rating": "mild"
+    },
+    {
+      "text": "Can find the end of the tape every time",
+      "rating": "mild"
+    },
+    {
+      "text": "Can start a campfire in the rain",
+      "rating": "mild"
+    },
+    {
+      "text": "Never loses a sock",
+      "rating": "mild"
+    },
+    {
+      "text": "Reads your handwriting without asking",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows the Wi-Fi password everywhere they go",
+      "rating": "mild"
+    },
+    {
+      "text": "Can pack a whole vacation into one carry-on",
+      "rating": "mild"
+    },
+    {
+      "text": "Always has a spare hair tie, pen and bandage",
+      "rating": "mild"
+    },
+    {
+      "text": "Built their own computer and then built you a better one",
+      "rating": "mild"
+    },
+    {
+      "text": "Finds the thing you lost in the first place they look",
+      "rating": "mild"
+    },
+    {
+      "text": "Can explain taxes using only candy",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows what that weird noise in your car is",
+      "rating": "mild"
+    },
+    {
+      "text": "Can fix a zipper with one tug",
+      "rating": "mild"
+    },
+    {
+      "text": "Has every tool, and returns the ones they borrow",
+      "rating": "mild"
+    },
+    {
+      "text": "Can carry all the groceries in one trip",
+      "rating": "mild"
+    },
+    {
+      "text": "Waters your plants, and they grow faster",
+      "rating": "mild"
+    },
+    {
+      "text": "Always brings the good trash bags to a campsite",
+      "rating": "mild"
+    },
+    {
+      "text": "Can refold a tent into its original bag",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows which fork to use and never mentions it",
+      "rating": "mild"
+    },
+    {
+      "text": "Writes thank-you notes for thank-you notes",
+      "rating": "mild"
+    },
+    {
+      "text": "Can get candle wax out of anything",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a label maker and uses it responsibly",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows how to sew, solder and juggle",
+      "rating": "mild"
+    },
+    {
+      "text": "Asks how your day was and waits for the answer",
+      "rating": "mild"
+    },
+    {
+      "text": "Never checks their phone while you're talking",
+      "rating": "mild"
+    },
+    {
+      "text": "Cheers loudest at your tiny achievements",
+      "rating": "mild"
+    },
+    {
+      "text": "Admits when they're wrong within five seconds",
+      "rating": "mild"
+    },
+    {
+      "text": "Says good morning to every bus driver",
+      "rating": "mild"
+    },
+    {
+      "text": "Lets people merge and gives a little wave",
+      "rating": "mild"
+    },
+    {
+      "text": "Tells you about the spinach in your teeth, quietly",
+      "rating": "mild"
+    },
+    {
+      "text": "Defends you when you're not in the room",
+      "rating": "mild"
+    },
+    {
+      "text": "Sits with the new person at lunch",
+      "rating": "mild"
+    },
+    {
+      "text": "Always takes the middle seat",
+      "rating": "mild"
+    },
+    {
+      "text": "Calls just to say they saw a cool bird",
+      "rating": "mild"
+    },
+    {
+      "text": "Never says \"I told you so,\" even when they told you so",
+      "rating": "mild"
+    },
+    {
+      "text": "Learned sign language to chat with one neighbor",
+      "rating": "mild"
+    },
+    {
+      "text": "Remembers the name of your stuffed animal",
+      "rating": "mild"
+    },
+    {
+      "text": "Walks you home even if they live the other way",
+      "rating": "mild"
+    },
+    {
+      "text": "Asks before they give advice",
+      "rating": "mild"
+    },
+    {
+      "text": "Celebrates your half-birthday",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives compliments so specific you think about them for years",
+      "rating": "mild"
+    },
+    {
+      "text": "Holds the elevator for anyone within a mile",
+      "rating": "mild"
+    },
+    {
+      "text": "Stays until the very end to help stack chairs",
+      "rating": "mild"
+    },
+    {
+      "text": "Can end any argument with a good snack",
+      "rating": "mild"
+    },
+    {
+      "text": "Shares their headphones on long trips",
+      "rating": "mild"
+    },
+    {
+      "text": "Sends soup by drone when you're sick",
+      "rating": "mild"
+    },
+    {
+      "text": "Pulls over to help turtles cross the road",
+      "rating": "mild"
+    },
+    {
+      "text": "Never makes you feel silly for asking",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes playlists for your exact mood",
+      "rating": "mild"
+    },
+    {
+      "text": "Laughs at themselves before anyone else can",
+      "rating": "mild"
+    },
+    {
+      "text": "Always brings an extra coat for someone who forgot theirs",
+      "rating": "mild"
+    },
+    {
+      "text": "Tips 50 percent and buses the table",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps every promise, even the dumb ones from childhood",
+      "rating": "mild"
+    },
+    {
+      "text": "Writes your name on the good leftovers",
+      "rating": "mild"
+    },
+    {
+      "text": "Waves back even when you weren't waving at them",
+      "rating": "mild"
+    },
+    {
+      "text": "Says \"take your time\" and means it",
+      "rating": "mild"
+    },
+    {
+      "text": "Plans surprise parties you actually enjoy",
+      "rating": "mild"
+    },
+    {
+      "text": "Can make a crying baby giggle in three seconds",
+      "rating": "mild"
+    },
+    {
+      "text": "Plays catch with every lonely dog at the park",
+      "rating": "mild"
+    },
+    {
+      "text": "Calls their grandma every single Sunday",
+      "rating": "mild"
+    },
+    {
+      "text": "Mails postcards from places only a mile away",
+      "rating": "mild"
+    },
+    {
+      "text": "Always saves you a seat",
+      "rating": "mild"
+    },
+    {
+      "text": "Reads bedtime stories to the neighbor's chickens",
+      "rating": "mild"
+    },
+    {
+      "text": "Won the lottery and paid off everyone's parking tickets",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a gold credit card with no limit and no bill",
+      "rating": "mild"
+    },
+    {
+      "text": "Inherited a toy factory and kept the slide",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns an airline where every seat is first class",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a jet ski for every day of the week",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets paid a full salary to test mattresses",
+      "rating": "mild"
+    },
+    {
+      "text": "Invented the pocket and gets a nickel for each one",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a water park that's closed to everyone but friends",
+      "rating": "mild"
+    },
+    {
+      "text": "Was tipped a yacht and doesn't make it weird",
+      "rating": "mild"
+    },
+    {
+      "text": "Bought the company that bullied your dad",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a diamond mine and terrible taste in jewelry, so you get it all",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a limousine with a ball pit",
+      "rating": "mild"
+    },
+    {
+      "text": "Found buried treasure and split it evenly",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a black card at the arcade",
+      "rating": "mild"
+    },
+    {
+      "text": "Pays your rent \"by accident\" every month",
+      "rating": "mild"
+    },
+    {
+      "text": "Is sponsored by a company that makes tiny donuts",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a soccer team and lets you play goalie",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a vault full of vintage video games",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets free samples everywhere, in full sizes",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a roller coaster with no line",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a helicopter pad and only uses it for pizza deliveries",
+      "rating": "mild"
+    },
+    {
+      "text": "Gets flown to Paris whenever they want a croissant",
+      "rating": "mild"
+    },
+    {
+      "text": "Is royalty in a country with great beaches",
+      "rating": "mild"
+    },
+    {
+      "text": "Has frequent flyer miles to the Moon",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a candle company and smells like every season",
+      "rating": "mild"
+    },
+    {
+      "text": "Got a lifetime pass to every theme park",
+      "rating": "mild"
+    },
+    {
+      "text": "Has their own brand of cereal, with a toy in every box",
+      "rating": "mild"
+    },
+    {
+      "text": "Was left a mansion by a very grateful ghost",
+      "rating": "mild"
+    },
+    {
+      "text": "Can fly, but only when it would help someone",
+      "rating": "mild"
+    },
+    {
+      "text": "Turns invisible to avoid small talk and takes you along",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a flying carpet with seat belts",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a genie who's a really good friend",
+      "rating": "mild"
+    },
+    {
+      "text": "Can talk to ghosts and gets them to do chores",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a potion that cures Mondays",
+      "rating": "mild"
+    },
+    {
+      "text": "Can shapeshift into your favorite chair",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a magic wand that mostly makes sandwiches",
+      "rating": "mild"
+    },
+    {
+      "text": "Is guarded by a tiny knight named Gerald",
+      "rating": "mild"
+    },
+    {
+      "text": "Was chosen by the sword in the stone and gave it back",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a unicorn with a clean driving record",
+      "rating": "mild"
+    },
+    {
+      "text": "Can stop time to let you finish your nap",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows a spell that finds lost remotes",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a magic hat full of warm cookies",
+      "rating": "mild"
+    },
+    {
+      "text": "Can breathe underwater and brings you back pearls",
+      "rating": "mild"
+    },
+    {
+      "text": "Befriended the monster under your bed",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a lamp that grants small but thoughtful wishes",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a cloud that follows them around and gives shade",
+      "rating": "mild"
+    },
+    {
+      "text": "Rides a phoenix and never gets singed",
+      "rating": "mild"
+    },
+    {
+      "text": "Can summon a taxi with their mind",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the hero of three different prophecies",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a crystal ball that only shows good news",
+      "rating": "mild"
+    },
+    {
+      "text": "Can turn puddles into hot chocolate",
+      "rating": "mild"
+    },
+    {
+      "text": "Is friends with a giant who helps people move",
+      "rating": "mild"
+    },
+    {
+      "text": "Once tricked the devil into doing community service",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a mirror that gives honest but kind opinions",
+      "rating": "mild"
+    },
+    {
+      "text": "Can make it snow exactly one day a year, on your birthday",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a haunted piano that takes requests",
+      "rating": "mild"
+    },
+    {
+      "text": "Was raised by friendly wizards and it shows",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a bag that holds everything and weighs nothing",
+      "rating": "mild"
+    },
+    {
+      "text": "Got bitten by a radioactive golden retriever",
+      "rating": "mild"
+    },
+    {
+      "text": "Can teleport, but still walks with you",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a gnome army that does the gardening",
+      "rating": "mild"
+    },
+    {
+      "text": "Speaks to trees and reports back the gossip",
+      "rating": "mild"
+    },
+    {
+      "text": "Has wings that double as a blanket",
+      "rating": "mild"
+    },
+    {
+      "text": "Broke a 300-year curse on their lunch break",
+      "rating": "mild"
+    },
+    {
+      "text": "Can mute any annoying sound by snapping",
+      "rating": "mild"
+    },
+    {
+      "text": "Owns a cursed sword that's actually very supportive",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a time-traveling toaster that makes toast yesterday",
+      "rating": "mild"
+    },
+    {
+      "text": "Is immortal and still shows up on time",
+      "rating": "mild"
+    },
+    {
+      "text": "Survived a bear attack and became the bear's accountant",
+      "rating": "mild"
+    },
+    {
+      "text": "Once saved an entire cruise with a ukulele",
+      "rating": "mild"
+    },
+    {
+      "text": "Was a child star and turned out great",
+      "rating": "mild"
+    },
+    {
+      "text": "Was a spy, retired, and now gives great tours",
+      "rating": "mild"
+    },
+    {
+      "text": "Was an astronaut and brought you a moon rock",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a retired pirate with a full pension",
+      "rating": "mild"
+    },
+    {
+      "text": "Got lost in the jungle and came back with a cookbook",
+      "rating": "mild"
+    },
+    {
+      "text": "Once landed a plane after the pilot fell asleep",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught a president how to floss dance",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a street named after them, and it has no potholes",
+      "rating": "mild"
+    },
+    {
+      "text": "Wrestled an alligator and now they're pen pals",
+      "rating": "mild"
+    },
+    {
+      "text": "Was the voice of your favorite cartoon sidekick",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a medal for bravery and uses it as a coaster",
+      "rating": "mild"
+    },
+    {
+      "text": "Talked two countries out of a war over brunch",
+      "rating": "mild"
+    },
+    {
+      "text": "Survived a month on a raft with perfect hair",
+      "rating": "mild"
+    },
+    {
+      "text": "Invented a holiday where everyone naps",
+      "rating": "mild"
+    },
+    {
+      "text": "Was on a game show and won you a boat",
+      "rating": "mild"
+    },
+    {
+      "text": "Has climbed Everest twice, the second time to clean up",
+      "rating": "mild"
+    },
+    {
+      "text": "Once stopped a runaway train with a smile and the brakes",
+      "rating": "mild"
+    },
+    {
+      "text": "Discovered a dinosaur and named it after you",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a wax statue in a museum, and it's flattering",
+      "rating": "mild"
+    },
+    {
+      "text": "Got a thank-you card from the ocean",
+      "rating": "mild"
+    },
+    {
+      "text": "Once out-stared a statue",
+      "rating": "mild"
+    },
+    {
+      "text": "Was knighted by accident and kept the horse",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a comic book series based on their weekends",
+      "rating": "mild"
+    },
+    {
+      "text": "Once fixed a satellite with chewing gum",
+      "rating": "mild"
+    },
+    {
+      "text": "Won a Nobel Prize for inventing a better sandwich",
+      "rating": "mild"
+    },
+    {
+      "text": "Found a lost city and left a nice review",
+      "rating": "mild"
+    },
+    {
+      "text": "Once got a standing ovation at the DMV",
+      "rating": "mild"
+    },
+    {
+      "text": "Escaped from quicksand and then rated it fairly",
+      "rating": "mild"
+    },
+    {
+      "text": "Talked a volcano out of it",
+      "rating": "mild"
+    },
+    {
+      "text": "Has every badge in your favorite monster-catching game",
+      "rating": "mild"
+    },
+    {
+      "text": "Always picks support and never complains about it",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives you the legendary loot even when they need it",
+      "rating": "mild"
+    },
+    {
+      "text": "Lets you be player one",
+      "rating": "mild"
+    },
+    {
+      "text": "Beat the impossible level and wrote you a guide",
+      "rating": "mild"
+    },
+    {
+      "text": "Reads all the lore so you don't have to",
+      "rating": "mild"
+    },
+    {
+      "text": "Always revives you first",
+      "rating": "mild"
+    },
+    {
+      "text": "Speedruns the chores and posts the time",
+      "rating": "mild"
+    },
+    {
+      "text": "Shares their streaming password with the whole block",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a spare controller that isn't sticky",
+      "rating": "mild"
+    },
+    {
+      "text": "Waits for you before watching the next episode",
+      "rating": "mild"
+    },
+    {
+      "text": "Can beat any boss with the starting weapon",
+      "rating": "mild"
+    },
+    {
+      "text": "Builds you a house next to theirs in every survival game",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a soundproof gaming room and a mini fridge",
+      "rating": "mild"
+    },
+    {
+      "text": "Invented your favorite board game",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows the rules to every card game and teaches patiently",
+      "rating": "mild"
+    },
+    {
+      "text": "Collects rare figurines and lets you touch them",
+      "rating": "mild"
+    },
+    {
+      "text": "Drew you a full map of the dungeon",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a retro game cartridge that never needs blowing",
+      "rating": "mild"
+    },
+    {
+      "text": "Always lets the little kid win",
+      "rating": "mild"
+    },
+    {
+      "text": "Rolls nothing but natural twenties",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a game developer who reads your bug reports",
+      "rating": "mild"
+    },
+    {
+      "text": "Made a world where everyone's frames are perfect",
+      "rating": "mild"
+    },
+    {
+      "text": "Always brings a portal to the next world",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a world so good it's never empty",
+      "rating": "mild"
+    },
+    {
+      "text": "Remembers every friend request they've ever accepted",
+      "rating": "mild"
+    },
+    {
+      "text": "Waves at every new player who joins",
+      "rating": "mild"
+    },
+    {
+      "text": "Teaches beginners how to calibrate, with snacks",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the calm one in every chaotic instance",
+      "rating": "mild"
+    },
+    {
+      "text": "Never clips through the furniture",
+      "rating": "mild"
+    },
+    {
+      "text": "Turns their particles off without being asked",
+      "rating": "mild"
+    },
+    {
+      "text": "Has an avatar small enough to fit in your pocket",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows every hidden room in every world",
+      "rating": "mild"
+    },
+    {
+      "text": "Gives the best headpats on the platform",
+      "rating": "mild"
+    },
+    {
+      "text": "Will hold the camera for the whole group",
+      "rating": "mild"
+    },
+    {
+      "text": "Is a trusted user who's actually trustworthy",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a ping of zero from anywhere on Earth",
+      "rating": "mild"
+    },
+    {
+      "text": "Always joins on you when you're sitting alone",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps their headset charged for six hours",
+      "rating": "mild"
+    },
+    {
+      "text": "Hosts movie nights where nobody talks over the movie",
+      "rating": "mild"
+    },
+    {
+      "text": "Has finger tracking and uses it for tiny hearts",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes world portals feel like a red carpet",
+      "rating": "mild"
+    },
+    {
+      "text": "Their mic has never once picked up a fan",
+      "rating": "mild"
+    },
+    {
+      "text": "Lets you borrow their favorite avatar",
+      "rating": "mild"
+    },
+    {
+      "text": "Has danced with every stranger in the club, respectfully",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows how to fix your audio on the first guess",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a real laugh that beats any soundboard",
+      "rating": "mild"
+    },
+    {
+      "text": "Once crossed the desert to return $PLAYERNAME$'s phone charger",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught $PLAYERNAME$ to ride a bike last week",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the reason $PLAYERNAME$ believes in love",
+      "rating": "mild"
+    },
+    {
+      "text": "Beat $PLAYERNAME$ in a staring contest and bought ice cream after",
+      "rating": "mild"
+    },
+    {
+      "text": "Let $PLAYERNAME$ name their yacht",
+      "rating": "mild"
+    },
+    {
+      "text": "Can finish $PLAYERNAME$'s sentences, and improves them",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ a job at the cookie factory",
+      "rating": "mild"
+    },
+    {
+      "text": "Pulled $PLAYERNAME$ out of a well, twice",
+      "rating": "mild"
+    },
+    {
+      "text": "Knows what $PLAYERNAME$ really did last summer and kept it quiet",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes $PLAYERNAME$ look tall in photos",
+      "rating": "mild"
+    },
+    {
+      "text": "Bought the billboard that says \"Thank you, $PLAYERNAME$\"",
+      "rating": "mild"
+    },
+    {
+      "text": "Wrote $PLAYERNAME$'s best joke and never took credit",
+      "rating": "mild"
+    },
+    {
+      "text": "Won custody of $PLAYERNAME$'s snack drawer and shares it",
+      "rating": "mild"
+    },
+    {
+      "text": "Is the only person $PLAYERNAME$ is scared of",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a spare room ready for you, and a shed ready for $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Knighted $PLAYERNAME$ with a baguette",
+      "rating": "mild"
+    },
+    {
+      "text": "Reads $PLAYERNAME$ a story when there's thunder",
+      "rating": "mild"
+    },
+    {
+      "text": "Let $PLAYERNAME$ drive the bus, once, safely",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ to admit you were right",
+      "rating": "mild"
+    },
+    {
+      "text": "Taught $PLAYERNAME$'s dog to play poker",
+      "rating": "mild"
+    },
+    {
+      "text": "Runs a support group for people who lost to $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Voted for $PLAYERNAME$ as president of the treehouse",
+      "rating": "mild"
+    },
+    {
+      "text": "Has $PLAYERNAME$'s secret cookie recipe memorized",
+      "rating": "mild"
+    },
+    {
+      "text": "Defeated $PLAYERNAME$ in a duel with pool noodles",
+      "rating": "mild"
+    },
+    {
+      "text": "Donated a park bench in $PLAYERNAME$'s honor",
+      "rating": "mild"
+    },
+    {
+      "text": "Convinced a museum that $PLAYERNAME$ is modern art",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a handshake with $PLAYERNAME$ that takes four minutes",
+      "rating": "mild"
+    },
+    {
+      "text": "Can translate what $PLAYERNAME$ says into normal words",
+      "rating": "mild"
+    },
+    {
+      "text": "Found $PLAYERNAME$'s missing sock and held a ceremony",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ and $PLAYERNAME$ to stop fighting",
+      "rating": "mild"
+    },
+    {
+      "text": "Was the best man at the wedding of $PLAYERNAME$ and a cactus",
+      "rating": "mild"
+    },
+    {
+      "text": "Makes $PLAYERNAME$ do your chores",
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps $PLAYERNAME$ away from the karaoke machine",
+      "rating": "mild"
+    },
+    {
+      "text": "Has a restraining order against boredom, signed by $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Got $PLAYERNAME$ on the cover of a fishing magazine",
+      "rating": "mild"
+    },
+    {
+      "text": "Invented a medal just for putting up with $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Can hypnotize $PLAYERNAME$ into cleaning the kitchen",
+      "rating": "mild"
+    },
+    {
+      "text": "Dedicated their first album to $PLAYERNAME$",
+      "rating": "mild"
+    },
+    {
+      "text": "Is what $PLAYERNAME$ sees when making a wish",
+      "rating": "mild"
+    },
+    {
+      "text": "Looks better in your hoodie than you do",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a jawline that could slice bread",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has legs that go all the way up and then some",
+      "rating": "spicy"
+    },
+    {
+      "text": "Smells so good that strangers follow them home",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can tie a cherry stem with their tongue and a knot in your ex's plans",
+      "rating": "spicy"
+    },
+    {
+      "text": "Sleeps naked and always makes the bed",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has thighs that could crack a walnut",
+      "rating": "spicy"
+    },
+    {
+      "text": "Gives hickeys in the shape of little hearts",
+      "rating": "spicy"
+    },
+    {
+      "text": "Looks incredible in a towel and even better dropping hints",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can talk you out of your pants and into a nicer pair",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a firefighter calendar, and they're every month",
+      "rating": "spicy"
+    },
+    {
+      "text": "Winks and a whole room needs to sit down",
+      "rating": "spicy"
+    },
+    {
+      "text": "Is the good kind of trouble at 2 AM",
+      "rating": "spicy"
+    },
+    {
+      "text": "Dances like nobody's watching, but everybody is",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has dimples on both ends",
+      "rating": "spicy"
+    },
+    {
+      "text": "Undresses you with their eyes and folds everything neatly",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has handcuffs, but only for bike security",
+      "rating": "spicy"
+    },
+    {
+      "text": "Reads romance novels out loud with commitment",
+      "rating": "spicy"
+    },
+    {
+      "text": "Looks like the \"after\" picture",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a bed the size of a small country",
+      "rating": "spicy"
+    },
+    {
+      "text": "Whispers in your ear and it's always a snack suggestion",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can slow dance you into next week",
+      "rating": "spicy"
+    },
+    {
+      "text": "Was asked to leave the pool for being too distracting",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a smolder that sets off smoke alarms",
+      "rating": "spicy"
+    },
+    {
+      "text": "Makes sweatpants look like formal wear",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a naughty list, and you're at the top",
+      "rating": "spicy"
+    },
+    {
+      "text": "Knows how to use their hips and their turn signal",
+      "rating": "spicy"
+    },
+    {
+      "text": "Is fully clothed and it's still too much",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will bail you out of jail without asking why",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a lawyer, a shovel and an alibi ready for you",
+      "rating": "spicy"
+    },
+    {
+      "text": "Takes the fall for the broken bed at the rental",
+      "rating": "spicy"
+    },
+    {
+      "text": "Holds the door shut in a public bathroom with no lock",
+      "rating": "spicy"
+    },
+    {
+      "text": "Throws up quietly and only in approved places",
+      "rating": "spicy"
+    },
+    {
+      "text": "Makes cocktails strong enough to strip paint",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a hangover cure that actually works",
+      "rating": "spicy"
+    },
+    {
+      "text": "Sneaks a full bottle of wine into the movies",
+      "rating": "spicy"
+    },
+    {
+      "text": "Calls you a cab, tucks you in and takes off your shoes",
+      "rating": "spicy"
+    },
+    {
+      "text": "Never posts the video of what you did at the wedding",
+      "rating": "spicy"
+    },
+    {
+      "text": "Won a drinking contest against a whole rugby team",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will start a fight for you and finish it too",
+      "rating": "spicy"
+    },
+    {
+      "text": "Once got the whole bar to apologize to you",
+      "rating": "spicy"
+    },
+    {
+      "text": "Makes the bouncer carry you in",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can talk their way out of handcuffs",
+      "rating": "spicy"
+    },
+    {
+      "text": "Keyed your ex's car, then buffed it out to be classy",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will pretend to be your hot date at any reunion",
+      "rating": "spicy"
+    },
+    {
+      "text": "Roasts your ex so well that the ex laughs",
+      "rating": "spicy"
+    },
+    {
+      "text": "Burned your ex's hoodie and bought you a better one",
+      "rating": "spicy"
+    },
+    {
+      "text": "Tells you when someone isn't worth shaving for",
+      "rating": "spicy"
+    },
+    {
+      "text": "Always deletes the unflattering angle",
+      "rating": "spicy"
+    },
+    {
+      "text": "Says \"you could do better\" and then is better",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a pull-out couch and excellent timing",
+      "rating": "spicy"
+    },
+    {
+      "text": "Farts in silence and never in an elevator",
+      "rating": "spicy"
+    },
+    {
+      "text": "Lights a match in the bathroom like a true professional",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a toilet with a heated seat and a bookshelf",
+      "rating": "spicy"
+    },
+    {
+      "text": "Poops on a perfect schedule and never clogs anything",
+      "rating": "spicy"
+    },
+    {
+      "text": "Buys the expensive toilet paper",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a bidet that plays jazz",
+      "rating": "spicy"
+    },
+    {
+      "text": "Always knocks, and always waits",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will check that weird mole for you",
+      "rating": "spicy"
+    },
+    {
+      "text": "Tells you if your fly is down with a secret code",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can burp your full name and it sounds lovely",
+      "rating": "spicy"
+    },
+    {
+      "text": "Will hold your bag while you pee behind a tree",
+      "rating": "spicy"
+    },
+    {
+      "text": "Warns you before taking off their shoes",
+      "rating": "spicy"
+    },
+    {
+      "text": "Waxes their own back and offers to do yours",
+      "rating": "spicy"
+    },
+    {
+      "text": "Smells good in every single crevice",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a doctor's note that says \"wow\"",
+      "rating": "spicy"
+    },
+    {
+      "text": "Blames the dog for you, even when there's no dog",
+      "rating": "spicy"
+    },
+    {
+      "text": "Was banned from the nude beach for causing sunstroke",
+      "rating": "spicy"
+    },
+    {
+      "text": "Owns a robe that opens at just the right moment",
+      "rating": "spicy"
+    },
+    {
+      "text": "Gives lap space to anyone who's cold",
+      "rating": "spicy"
+    },
+    {
+      "text": "Does body shots with sparkling water and full eye contact",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a hot accent that gets thicker after dark",
+      "rating": "spicy"
+    },
+    {
+      "text": "Kisses on the first date and calls on the second day",
+      "rating": "spicy"
+    },
+    {
+      "text": "Skinny-dips, but with a lifeguard certificate",
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a mattress with a five-star rating from everyone",
+      "rating": "spicy"
+    },
+    {
+      "text": "Makes the walk of shame look like a parade",
+      "rating": "spicy"
+    },
+    {
+      "text": "Flirts like a professional and cuddles like an amateur",
+      "rating": "spicy"
+    },
+    {
+      "text": "Was voted \"Best Butt\" by a jury of their peers",
+      "rating": "spicy"
+    },
+    {
+      "text": "Sends photos that make you drop your phone in soup",
+      "rating": "spicy"
+    },
+    {
+      "text": "Owns matching underwear for every day, holidays included",
+      "rating": "spicy"
+    },
+    {
+      "text": "Can make laundry day feel illegal",
+      "rating": "spicy"
+    },
+    {
+      "text": "Is dirty-minded but very clean-sheeted",
+      "rating": "spicy"
+    },
+    {
+      "text": "Made $PLAYERNAME$ blush, and that takes work",
+      "rating": "spicy"
+    },
+    {
+      "text": "Turned down $PLAYERNAME$ for you without blinking",
+      "rating": "spicy"
+    },
+    {
+      "text": "Is hotter than $PLAYERNAME$, according to $PLAYERNAME$",
+      "rating": "spicy"
+    },
+    {
+      "text": "Made $PLAYERNAME$ walk home in a toga",
+      "rating": "spicy"
+    },
+    {
+      "text": "Told $PLAYERNAME$ to put a shirt on, politely",
+      "rating": "spicy"
+    },
+    {
+      "text": "Drank $PLAYERNAME$ under the table, then brought a pillow",
+      "rating": "spicy"
+    },
+    {
+      "text": "Held $PLAYERNAME$'s hair back through an entire cruise",
+      "rating": "spicy"
     }
   ],
   "red": [
@@ -2852,6 +6052,1256 @@
       "size": 3,
       "rating": "spicy",
       "deck": "christmas"
+    },
+    {
+      "text": "Says \"no offense\" before every sentence",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Takes the stairs two at a time and judges you for not",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Answers every question with another question",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Sets 27 alarms and sleeps through all of them",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Never refills the ice tray",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Sings the wrong lyrics with total confidence",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Eats pizza crust first",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Replies-all to everything",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Tells you the plot of their dream for 40 minutes",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Walks slowly in the exact middle of the sidewalk",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Pronounces the \"L\" in \"salmon\"",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Claps at the end of every conversation",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Uses speakerphone on public transit",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Says \"I'm five minutes away\" while still in the shower",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Corrects your grammar in birthday cards",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Never uses their turn signal, even when asked",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Bites ice cream with their front teeth",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Shushes people at the gym",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Uses 14 pillows and calls it \"minimal\"",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Only communicates in memes from 2012",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Leaves the microwave with one second on the clock",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Holds up every photo to zoom in on themselves",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Says \"wakey wakey\" at any hour",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Never mutes, and has three birds and a smoke alarm chirping",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Stands two inches from your face in VR",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Brings a kazoo to every serious conversation",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Asks $PLAYERNAME$ for permission before doing anything",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Compares everything you do to $PLAYERNAME$",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Accidentally calls you $PLAYERNAME$ at least once a day",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Ends every story with \"but $PLAYERNAME$ tells it better\"",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Has $PLAYERNAME$ as their ringtone",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Laughs exactly like $PLAYERNAME$",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Screenshots every chat and sends it to $PLAYERNAME$",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Still owes $PLAYERNAME$ forty bucks",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Invites $PLAYERNAME$ to everything without telling you",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a seat belt in their bed \"just in case\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Claims to be allergic to Wednesdays",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Writes one-star reviews of their friends",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Treats every board game like an actual war",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps 60 unlabeled jars in the fridge and won't discuss them",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Only drives in reverse \"to save miles\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Brings a lawyer to game night",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Throws a funeral for every dead phone",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Holds grudges against traffic lights",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Practices sword fighting in the kitchen at 3 AM",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a fake accent and can't remember which one",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Adopted a seagull, and it runs the household",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Refuses to enter a room until they're announced",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Charges you rent for sitting on their couch",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Replaced all their furniture with yoga balls",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Joins every wedding photo, invited or not",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Starts a slow clap during arguments",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has 40 wind chimes and lives in a wind tunnel",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Named their fists \"Sunday\" and \"Brunch\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Won't stop recruiting people for their mime troupe",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Will not let anyone leave a party without a group chant",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Hides behind furniture to \"keep you sharp\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Wears a crash-heavy avatar and refuses to take it off",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Plays a soundboard through every serious moment",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Says they're a hacker because they opened the console once",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Makes $PLAYERNAME$ settle every argument you have",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a tattoo of $PLAYERNAME$'s username, misspelled",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Is suing $PLAYERNAME$ over a sandwich",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has been banned from $PLAYERNAME$'s house four separate times",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Dresses up as $PLAYERNAME$ on weekends",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Wrote a 300-page fan fiction about $PLAYERNAME$ and a toaster",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Only trusts advice from $PLAYERNAME$",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Named all nine of their cats $PLAYERNAME$",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Got into a fistfight with $PLAYERNAME$ over a parking spot",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps setting a place at dinner for $PLAYERNAME$",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Sold $PLAYERNAME$'s couch while $PLAYERNAME$ was sitting on it",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has been banned from every zoo on the continent",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Believes mirrors are windows into \"the other guys\"",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a bunker, and there's already a room with your name on it",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Was raised by geese and still answers to them",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Sold the neighborhood to a wizard without asking",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Sleeps standing up with both eyes open, facing your bed",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has never been seen in the same room as the swamp monster",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Replaced all the smoke detectors with ham",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Communicates with the furnace, and it's winning",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Declared war on the ocean and is losing",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps 200 bees in the car \"for company\"",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Started a cult by accident and can't find the exit",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Owes the Moon money",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Can only be stopped by an ancient riddle",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a countdown clock on the wall and won't explain it",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Legally changed their name to a scream",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Performs their own dental work, and yours if you nap",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is four years into a staring contest with a statue",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Eats light bulbs for \"inner glow\"",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Wears a full suit of armor in the swimming pool",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has been living in your attic since before you moved in",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Put your house up as a bet in a snail race",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a twin nobody can prove isn't just them in a wig",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a secret tunnel that ends under $PLAYERNAME$'s bed",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is building a second $PLAYERNAME$ in the garage",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Takes orders from a sock puppet named $PLAYERNAME$",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a wall of photos and red string, all leading to $PLAYERNAME$",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Traded $PLAYERNAME$ to pirates for a nicer hat",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has been pretending to be $PLAYERNAME$ for tax purposes",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Swapped your brakes for a whoopee cushion, blames $PLAYERNAME$",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Summoned a demon to win an argument with $PLAYERNAME$",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Buried something in the yard and only $PLAYERNAME$ knows what",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Left a goat in charge of $PLAYERNAME$'s bank account",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Announces every fart like a sports commentator",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Never washes their hands and says \"I have nothing to hide\"",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Pees with the door open and keeps chatting",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Scratches and sniffs, in that order",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Blows their nose into their own sleeve",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Leaves a beard's worth of hair in the sink",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wears the same gym shirt all week, \"it's broken in\"",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Burps in your face and asks you to guess lunch",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses your towel, and not for the top half",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Says \"that's what she said\" at funerals",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Gives everyone a wet willy as a greeting",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Sends you bathroom selfies, seated",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Texts $PLAYERNAME$ from the toilet, with updates",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Pees in the shower, including other people's",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Practices nude yoga in the front window",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Calls their ex during every date \"for feedback\"",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Eats string cheese in the bathtub and lets it float",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a drawer of used bandages, sorted by memory",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wears a thong over their pants on Fridays",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Hasn't flushed since the water bill went up",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Pops other people's pimples without asking",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Gives their body odor a name and sets it a place at dinner",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses a sock as a coffee filter, not a new sock",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Moans loudly while eating soup",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Shaves their back over the kitchen sink",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Got a lower back tattoo of their own face",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Drunk-dials $PLAYERNAME$ every night and cries about a burrito",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Farted in an elevator and framed $PLAYERNAME$",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Collects belly button lint and is knitting you a scarf",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Keeps a jar of \"mystery juice\" and tops it up daily",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses a toilet brush as a back scratcher",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Makes cheese at home and won't say from what",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a toe in the freezer, and it isn't theirs",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Flosses with hair they found in the drain",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wears a wig made entirely of their own back hair",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Gargles pickle juice and spits it back in the jar",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a live tapeworm named Susan and celebrates its birthday",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Chews gum they find under tables and rates the flavors",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Bathes once a year, in gravy",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Is naked under the trench coat, and so are the raccoons",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Seasons their food with foot dust",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Keeps every tissue they've ever used in a scrapbook",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Got kicked out of a nudist colony for being \"too much\"",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Throws up in their mouth and calls it \"seconds\"",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Runs an underground toe-wrestling ring with $PLAYERNAME$ as the prize",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Sneaks their own toenails into $PLAYERNAME$'s cereal",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Says \"guess what\" and then forgets what",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Uses your phone charger and leaves it at 2 percent",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Eats the last slice and leaves the empty box",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Whistles the same four notes all day",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Reads the menu for 45 minutes and orders water",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Calls every movie \"mid\" without watching it",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Pushes the elevator button 30 times",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Starts clapping along and is never on the beat",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Gives directions using trees that were cut down",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Sends voice messages longer than most podcasts",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Asks \"are you asleep?\" until you aren't",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Puts empty milk cartons back in the fridge",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Plays the recorder, and only the recorder",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Says \"long story short\" and it never is",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Wears sunglasses indoors and walks into doors",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Pauses the movie to explain the movie",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Drops into every world and yells \"WHO'S THE OWNER?\"",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Crouches up and down until you wave back",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Reports $PLAYERNAME$ for \"bad vibes\" every week",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Thinks $PLAYERNAME$ is a brand of cereal",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Tells everyone $PLAYERNAME$ is their cousin",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Borrowed $PLAYERNAME$'s hoodie in 2019 and denies it",
+      "size": 1,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a spreadsheet ranking all their friends, updated live",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Tips the waiter in riddles",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Is in a feud with the mailman's dog, and losing",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has 14 half-finished tattoos of the same horse",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Believes traffic laws are \"more of a vibe\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Yells \"PLOT TWIST\" before all bad news",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Won't sit down until the chair \"earns it\"",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a live lobster in the bathtub and calls it Dad",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Solves every problem with glitter",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a personal theme song and waits for it to finish",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Thinks gravity is optional and keeps testing it",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Cries at every commercial, especially for tires",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Proposes to someone at every wedding they attend",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Stores all their money in a hollow loaf of bread",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Practices their Oscar speech during your birthday toast",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Trained their cat to testify against you",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Brings a leaf blower to the library",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Tried to return $PLAYERNAME$ to a store without a receipt",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Holds weekly meetings about $PLAYERNAME$, with slides",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Has $PLAYERNAME$ listed as a pet on the lease",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Challenges $PLAYERNAME$ to a duel at every brunch",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Sells maps to $PLAYERNAME$'s house",
+      "size": 2,
+      "rating": "mild"
+    },
+    {
+      "text": "Put a curse on your lawn and now it whispers",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Was declared a natural disaster in two states",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps a door in the basement that knocks back",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is the reason your town has that one weird law",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a scarecrow that wasn't there yesterday",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Married their own reflection and it wants a divorce",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Adopted a full-grown bear and told it you're the intruder",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Runs a black market for left shoes",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Replaced your family with very convincing mannequins",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Feeds something in the lake and it's getting bigger",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Sold your kidneys in advance and the buyer is \"flexible\"",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Ran for mayor, lost, and moved into the office anyway",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a trapdoor under every chair but their own",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Opened a portal in the garage and lost the remote",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Is 400 tiny spiders with a driver's license",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Was raised by a vending machine and only accepts coins",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Launched your car into space to see if it would float",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Hired a hitman for the neighbor's wind chimes",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Has a court date with the concept of time",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Shrank $PLAYERNAME$ and can't find which pocket",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Told the aliens to take $PLAYERNAME$ first",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Keeps $PLAYERNAME$ in the will, the attic, or both",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Sacrificed $PLAYERNAME$'s lunch to an ancient god",
+      "size": 3,
+      "rating": "mild"
+    },
+    {
+      "text": "Eats in the bathroom \"to save time\"",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Scratches their butt with your TV remote",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses their shirt as a napkin, then your shirt",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Spits when they talk and stands closer to make up for it",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Picks their nose at red lights and waves",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Calls every bathroom trip \"dropping an album\"",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Adjusts their underwear mid-handshake",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Fishes hair out of the drain and shows you",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Walks around shirtless and sticks to the furniture",
+      "size": 1,
+      "rating": "spicy"
+    },
+    {
+      "text": "Grows mushrooms between their toes on purpose",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Keeps a ranking of everyone's butts, laminated",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses mayonnaise as a moisturizer, all over",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has sex playlists named after their exes",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Cuts a window in every pair of pants \"for airflow\"",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Clogs every toilet they meet and signs the wall",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Sweats through chairs and apologizes to the chair",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Drinks the hot dog water and smacks their lips",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wears edible underwear on hikes and snacks on the way",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Saves their sneezes in labeled bags",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Got banned from the hot tub for \"making soup\"",
+      "size": 2,
+      "rating": "spicy"
+    },
+    {
+      "text": "Pees in bottles and lost track of which is the lemonade",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has a mattress that squelches and won't say why",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Lets the dog floss for them",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Keeps a scab collection and knows every one by name",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Uses one diaper per road trip, whether they need it or not",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Found meat on the highway and is hosting dinner",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Grew a single 12-inch nose hair and braids it",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Brews kombucha in their old gym shoes",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Has something living in their belly button, and it pays rent",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Licks the subway pole \"for the minerals\"",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wipes with a pinecone and swears by it",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Poops in the woods behind your house, by choice",
+      "size": 3,
+      "rating": "spicy"
+    },
+    {
+      "text": "Wrung out a gym towel into $PLAYERNAME$'s water bottle",
+      "size": 3,
+      "rating": "spicy"
     }
   ]
 }
